@@ -1,7 +1,7 @@
-import "dotenv/config";
 import app from "./app";
+import config from "./config";
 
-const PORT = process.env.PORT;
+const PORT = config.port;
 
 async function main() {
 
